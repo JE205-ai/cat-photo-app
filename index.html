@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>CatPhotoApp</title>
+  </head>
+
+  <body>
+    <main>
+      <!--todo add link to cat photos      -->
+
+      <p>click to see the <a href="#" target="_blank">cat photos</a></p>
+      <a href="#">
+        <img src="cat.jpeg" alt="to describe the image" />
+      </a>
+      <h3>cat lists</h3>
+      <div class="lists">
+        <p>things cat <em>love</em>:</p>
+        <ul>
+          <li>tuna</li>
+          <li>lasagna</li>
+          <li>laser</li>
+        </ul>
+        <img src="lasagna.jpg" alt="lasagna" />
+
+        <p>things cat <strong>hate</strong>:</p>
+        <ol>
+          <li>flea treatment</li>
+          <li>thunder</li>
+          <li>other kats</li>
+        </ol>
+      </div>
+      <form action="/submit-cat-photo">
+        <!-- Wraps the circle and the visible word "indoor" together so clicking the word also clicks the circle -->
+        <label for="indoor">
+          <!-- Creates the round circle button; "id" is its secret code name, and "name" links it with outdoor -->
+          <input id="indoor" type="radio" name="indoor-outdoor" />
+          <!-- The visible word "indoor" shown on the screen next to the circle -->
+          indoor
+          <!-- Closes the clickable wrapper for "indoor" --> </label
+        ><br />
+
+        <!-- Wraps the second circle and the visible word "outdoor" together so clicking the word also clicks the circle -->
+        <label for="outdoor">
+          <!-- Creates the second round circle button; "name" keeps it in the same group so only one circle can be picked -->
+          <input id="outdoor" type="radio" name="indoor-outdoor" />
+          <!-- The visible word "outdoor" shown on the screen next to the circle -->
+          outdoor
+          <!-- Closes the clickable wrapper for "outdoor" --> </label
+        ><br />
+
+        <label for="loving">
+          <input id="loving" type="checkbox" name="personality" /> Loving</label
+        >
+        <br />
+
+        <label for="lazy">
+          <input id="loving" type="checkbox" name="personality" />lazy</label
+        >
+        <br />
+
+        <label for="energetics">
+          <input
+            id="loving"
+            type="checkbox"
+            name="personality"
+          />energetics</label
+        >
+        <br />
+
+        <!-- Creates a text box where the user types a photo link; "required" stops them from leaving it empty -->
+        <input type="text" placeholder="cat photo URL" required />
+
+        <!-- Creates the button that sends all the form answers when clicked -->
+        <button type="submit">Submit</button>
+
+        <!-- Closes the form container -->
+      </form>
+    </main>
+    <footer>
+      <p>
+        <small>
+          copyright - <a href="http://freecodecamp.org">freecodecamp</a></small
+        >
+      </p>
+    </footer>
+  </body>
+</html>
